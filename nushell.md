@@ -12,7 +12,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 
 
 
-## 
+######################## cargo国内镜像 #################################################################
 
 # 国内镜像
 # 由于rustup官方服务器在国外，如果直接按照rust官网的安装方式安装非常容易失败，即使不失败也非常非常慢。
@@ -29,5 +29,5 @@ RUSTUP_UPDATE_ROOT="http://mirrors.ustc.edu.cn/rust-static/rustup"
 export RUSTUP_DIST_SERVER=https://mirrors.tuna.tsinghua.edu.cn/rustup
 # 执行安装脚本
 bash rust.sh
-
+######################## cargo国内镜像 #################################################################
 ```
