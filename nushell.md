@@ -1,5 +1,7 @@
 ```shell
 ######################## Install rust on Linux #################################################################
+### https://www.rust-lang.org/tools/install
+
 # Install rust on Linux
 curl https://sh.rustup.rs -sSf | sh
 
