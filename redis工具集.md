@@ -10,11 +10,14 @@ https://python-parallel-programmning-cookbook.readthedocs.io/zh_CN/latest/
 
 支持多种数据库，Modern, native, and friendly GUI tool for relational databases: MySQL, PostgreSQL, SQLite & more
 
-RedisDesktopManager
+RedisDesktopManager for Windows
 
-https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.4.2/Another-Redis-Desktop-Manager.1.4.2.exe
+[github下载地址](https://github.com/qishibo/AnotherRedisDesktopManager/releases/download/v1.4.2/Another-Redis-Desktop-Manager.1.4.2.exe
+)
 
-https://gitee.com/qishibo/AnotherRedisDesktopManager/attach_files/622289/download/Another-Redis-Desktop-Manager.1.4.2.exe
+
+[gitee下载地址](https://gitee.com/qishibo/AnotherRedisDesktopManager/attach_files/622289/download/Another-Redis-Desktop-Manager.1.4.2.exe
+)
 
 vscode 扩展
 
