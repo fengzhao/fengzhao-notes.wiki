@@ -4,7 +4,7 @@
 ```shell
  mount -t proc proc /proc
 
-# Linux kernel 3.2以上，root用户可以通过设置挂载参数手动挂载这个文件系，设置内核让普通用户看不到其它用户的进程。适用于有多个用户使用的系统。
+# Linux kernel 3.2以上，root用户可以设置挂载参数手动挂载，设置内核让普通用户看不到其它用户的进程。适用于有多个用户使用的系统。
 # 该功能由内核提供，因此本教程适用于Debian/Ubuntu/RHEL/CentOS等。
 
 
